@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Fashion: Sustainable Trends in 2024",
+    "excerpt": "Discover how sustainable fashion is shaping the industry this year with innovative materials and ethical practices.",
+    "image": "/images/blog/future-fashion.jpg",
+    "date": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "title": "Top 10 Wardrobe Essentials for the Modern Professional",
+    "excerpt": "Build a versatile work wardrobe with these timeless pieces that never go out of style.",
+    "image": "/images/blog/wardrobe-essentials.jpg",
+    "date": "2024-01-10"
+  },
+  {
+    "id": 3,
+    "title": "Seasonal Color Palettes: What's Trending This Year",
+    "excerpt": "Explore the hottest color trends for the upcoming seasons and how to incorporate them into your wardrobe.",
+    "image": "/images/blog/color-palettes.jpg",
+    "date": "2024-01-05"
+  },
+  {
+    "id": 4,
+    "title": "Accessorizing 101: Elevate Your Outfits",
+    "excerpt": "Learn the art of accessorizing to transform your basic outfits into stylish statements.",
+    "image": "/images/blog/accessorizing.jpg",
+    "date": "2023-12-28"
+  },
+  {
+    "id": 5,
+    "title": "The Rise of Gender-Neutral Fashion",
+    "excerpt": "How the fashion industry is embracing gender-neutral designs and what it means for the future of style.",
+    "image": "/images/blog/gender-neutral.jpg",
+    "date": "2023-12-20"
+  },
+  {
+    "id": 6,
+    "title": "Capsule Wardrobe: Less is More",
+    "excerpt": "Create a minimalist wardrobe that maximizes style while minimizing environmental impact.",
+    "image": "/images/blog/capsule-wardrobe.jpg",
+    "date": "2023-12-15"
+  }
+]
